@@ -18,27 +18,17 @@ Strategic planning roadmap: Support business unit/ functions to prioritize and s
 
 ## IT Planning Questions
 
-Which applications are the best candidates for rationalization?
-
-What applications are affected by removal of a technology?
-
-What is the health of key applications?
-
-What is the (value) lifecycle of key applications?
-
-What is the roadmap of an application and technology over time?
-
-Which key business capabilities have high technology risk?
-
-For a given strategy, what is its project and application roadmap?
-
-Determine key questions that need to be answered in terms of the portfolio as a whole
-
-Identify the key outcomes you want to achieve, e.g., eliminating redundancy
-
-Partner up with the PMO, GRC, Finance and Application Management - as needed
-
-Establish the application inventory attributes (fields) you want to track - less is more! If the attribute does not drive a decision - don’t collect it!
+1. Which applications are the best candidates for rationalization?
+2. What applications are affected by removal of a technology?
+3. What is the health of key applications?
+4. What is the (value) lifecycle of key applications?
+5. What is the roadmap of an application and technology over time?
+6. Which key business capabilities have high technology risk?
+7. For a given strategy, what is its project and application roadmap?
+## Determine key questions that need to be answered in terms of the portfolio as a whole
+## Identify the key outcomes you want to achieve, e.g., eliminating redundancy
+## Partner up with the PMO, GRC, Finance and Application Management - as needed
+## Establish the application inventory attributes (fields) you want to track - less is more! If the attribute does not drive a decision - don’t collect it!
 
 Subscribe to the three Cs for the data being collected: Clear, Correct and Current
 
